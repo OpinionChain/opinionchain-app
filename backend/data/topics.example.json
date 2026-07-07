@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Best chain for on-chain polling?",
+    "options": ["Stellar", "Ethereum", "Solana"]
+  },
+  {
+    "title": "Preferred smart contract language?",
+    "options": ["Rust", "Solidity", "Move"]
+  }
+]
