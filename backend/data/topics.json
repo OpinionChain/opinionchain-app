@@ -1,0 +1,968 @@
+[
+  {
+    "title": "Best programming language for beginners?",
+    "options": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C++"
+    ]
+  },
+  {
+    "title": "Tabs or spaces?",
+    "options": [
+      "Tabs",
+      "Spaces"
+    ]
+  },
+  {
+    "title": "Best JavaScript framework?",
+    "options": [
+      "React",
+      "Vue",
+      "Svelte",
+      "Angular"
+    ]
+  },
+  {
+    "title": "Mac or Windows for development?",
+    "options": [
+      "Mac",
+      "Windows",
+      "Linux"
+    ]
+  },
+  {
+    "title": "Best code editor?",
+    "options": [
+      "VS Code",
+      "JetBrains IDEs",
+      "Vim/Neovim",
+      "Sublime Text"
+    ]
+  },
+  {
+    "title": "Should AI-generated code require human review before merging?",
+    "options": [
+      "Always",
+      "Only for critical systems",
+      "Never necessary"
+    ]
+  },
+  {
+    "title": "REST or GraphQL for new APIs?",
+    "options": [
+      "REST",
+      "GraphQL",
+      "Depends on the project"
+    ]
+  },
+  {
+    "title": "Best cloud provider?",
+    "options": [
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Other"
+    ]
+  },
+  {
+    "title": "Should open source maintainers be paid by default?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for critical infrastructure"
+    ]
+  },
+  {
+    "title": "Monorepo or polyrepo?",
+    "options": [
+      "Monorepo",
+      "Polyrepo",
+      "Depends on team size"
+    ]
+  },
+  {
+    "title": "Best blockchain for everyday payments?",
+    "options": [
+      "Stellar",
+      "Solana",
+      "Ethereum",
+      "Bitcoin Lightning"
+    ]
+  },
+  {
+    "title": "Will most people own crypto within 10 years?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in some countries"
+    ]
+  },
+  {
+    "title": "Best pizza topping?",
+    "options": [
+      "Pepperoni",
+      "Mushroom",
+      "Pineapple",
+      "Extra cheese"
+    ]
+  },
+  {
+    "title": "Coffee or tea?",
+    "options": [
+      "Coffee",
+      "Tea",
+      "Neither"
+    ]
+  },
+  {
+    "title": "Best fast food chain?",
+    "options": [
+      "McDonald's",
+      "Burger King",
+      "KFC",
+      "Chick-fil-A"
+    ]
+  },
+  {
+    "title": "Is pineapple on pizza acceptable?",
+    "options": [
+      "Yes",
+      "No",
+      "Only sometimes"
+    ]
+  },
+  {
+    "title": "Best breakfast food?",
+    "options": [
+      "Eggs",
+      "Pancakes",
+      "Cereal",
+      "Bread and tea"
+    ]
+  },
+  {
+    "title": "Jollof rice: Nigeria or Ghana?",
+    "options": [
+      "Nigeria",
+      "Ghana",
+      "Senegal"
+    ]
+  },
+  {
+    "title": "Best way to eat suya?",
+    "options": [
+      "Plain",
+      "Extra pepper",
+      "With onions and tomatoes"
+    ]
+  },
+  {
+    "title": "Sweet or salty snacks?",
+    "options": [
+      "Sweet",
+      "Salty",
+      "Both equally"
+    ]
+  },
+  {
+    "title": "Best streaming service?",
+    "options": [
+      "Netflix",
+      "YouTube",
+      "Disney+",
+      "Amazon Prime"
+    ]
+  },
+  {
+    "title": "Best music genre?",
+    "options": [
+      "Afrobeats",
+      "Hip-hop",
+      "Amapiano",
+      "Pop"
+    ]
+  },
+  {
+    "title": "Movies or TV series?",
+    "options": [
+      "Movies",
+      "TV series",
+      "Both equally"
+    ]
+  },
+  {
+    "title": "Best superhero franchise?",
+    "options": [
+      "Marvel",
+      "DC",
+      "Neither"
+    ]
+  },
+  {
+    "title": "Should movie theaters still exist in 20 years?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for blockbusters"
+    ]
+  },
+  {
+    "title": "Best way to watch football?",
+    "options": [
+      "At the stadium",
+      "At home",
+      "At a viewing center"
+    ]
+  },
+  {
+    "title": "Best football club in the world?",
+    "options": [
+      "Real Madrid",
+      "Manchester City",
+      "Barcelona",
+      "Other"
+    ]
+  },
+  {
+    "title": "Is the offside rule too complicated?",
+    "options": [
+      "Yes",
+      "No",
+      "It's fine as is"
+    ]
+  },
+  {
+    "title": "Best sport to watch?",
+    "options": [
+      "Football",
+      "Basketball",
+      "Boxing",
+      "Athletics"
+    ]
+  },
+  {
+    "title": "Messi or Ronaldo?",
+    "options": [
+      "Messi",
+      "Ronaldo",
+      "Both are equally great"
+    ]
+  },
+  {
+    "title": "Should social media platforms verify user identity?",
+    "options": [
+      "Yes, always",
+      "No, keep it anonymous",
+      "Only for public figures"
+    ]
+  },
+  {
+    "title": "Is remote work better than office work?",
+    "options": [
+      "Remote",
+      "Office",
+      "Hybrid is best"
+    ]
+  },
+  {
+    "title": "Should the 4-day work week become standard?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends on the industry"
+    ]
+  },
+  {
+    "title": "Should university be free?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for certain fields"
+    ]
+  },
+  {
+    "title": "Is a college degree still necessary to get a good job?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends on the field"
+    ]
+  },
+  {
+    "title": "Should coding be taught in every school?",
+    "options": [
+      "Yes",
+      "No",
+      "Only as an elective"
+    ]
+  },
+  {
+    "title": "Best way to learn a new skill?",
+    "options": [
+      "Online courses",
+      "University",
+      "Self-taught / YouTube",
+      "Mentorship"
+    ]
+  },
+  {
+    "title": "Should exams be replaced by project-based assessment?",
+    "options": [
+      "Yes",
+      "No",
+      "A mix of both"
+    ]
+  },
+  {
+    "title": "Should governments regulate AI development?",
+    "options": [
+      "Yes, heavily",
+      "Yes, lightly",
+      "No regulation needed"
+    ]
+  },
+  {
+    "title": "Will AI create more jobs than it destroys?",
+    "options": [
+      "Yes",
+      "No",
+      "Too early to tell"
+    ]
+  },
+  {
+    "title": "Should there be a universal basic income?",
+    "options": [
+      "Yes",
+      "No",
+      "Only as a temporary safety net"
+    ]
+  },
+  {
+    "title": "Should voting be mandatory?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Should the voting age be lowered to 16?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Is term-limiting all political offices a good idea?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for the executive"
+    ]
+  },
+  {
+    "title": "Should social media companies be regulated like utilities?",
+    "options": [
+      "Yes",
+      "No",
+      "Only the largest platforms"
+    ]
+  },
+  {
+    "title": "Is nuclear energy the future of clean power?",
+    "options": [
+      "Yes",
+      "No",
+      "Only alongside renewables"
+    ]
+  },
+  {
+    "title": "Should single-use plastics be banned globally?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in wealthy countries first"
+    ]
+  },
+  {
+    "title": "Is climate change the biggest threat facing humanity?",
+    "options": [
+      "Yes",
+      "No",
+      "One of several major threats"
+    ]
+  },
+  {
+    "title": "Should meat consumption be taxed to fight climate change?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Should electric vehicles be mandatory by 2035?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for new car sales"
+    ]
+  },
+  {
+    "title": "Is space exploration a good use of public money?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for scientific missions"
+    ]
+  },
+  {
+    "title": "Will humans live on Mars within 50 years?",
+    "options": [
+      "Yes",
+      "No",
+      "Maybe a small colony"
+    ]
+  },
+  {
+    "title": "Should billionaires exist?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if heavily taxed"
+    ]
+  },
+  {
+    "title": "Is capitalism the best economic system?",
+    "options": [
+      "Yes",
+      "No",
+      "A mixed economy is better"
+    ]
+  },
+  {
+    "title": "Should minimum wage be tied to cost of living?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Is cash becoming obsolete?",
+    "options": [
+      "Yes",
+      "No",
+      "It will remain for a niche use"
+    ]
+  },
+  {
+    "title": "Should banks be required to offer crypto services?",
+    "options": [
+      "Yes",
+      "No",
+      "Optional, based on demand"
+    ]
+  },
+  {
+    "title": "Is investing in stocks better than real estate?",
+    "options": [
+      "Stocks",
+      "Real estate",
+      "Depends on the market"
+    ]
+  },
+  {
+    "title": "Should everyone be required to learn personal finance in school?",
+    "options": [
+      "Yes",
+      "No",
+      "Only as an elective"
+    ]
+  },
+  {
+    "title": "iOS or Android?",
+    "options": [
+      "iOS",
+      "Android"
+    ]
+  },
+  {
+    "title": "Best smartphone brand?",
+    "options": [
+      "Apple",
+      "Samsung",
+      "Google",
+      "Other"
+    ]
+  },
+  {
+    "title": "Foldable phones: gimmick or the future?",
+    "options": [
+      "Gimmick",
+      "The future",
+      "Too early to tell"
+    ]
+  },
+  {
+    "title": "Should social media have a minimum age limit strictly enforced?",
+    "options": [
+      "Yes",
+      "No",
+      "Only above 13"
+    ]
+  },
+  {
+    "title": "Is TikTok good or bad for society?",
+    "options": [
+      "Good",
+      "Bad",
+      "Mixed impact"
+    ]
+  },
+  {
+    "title": "Should influencers disclose all paid partnerships?",
+    "options": [
+      "Yes, always",
+      "Only for large sums",
+      "Not necessary"
+    ]
+  },
+  {
+    "title": "Is online dating better than meeting people in person?",
+    "options": [
+      "Online",
+      "In person",
+      "Both work equally well"
+    ]
+  },
+  {
+    "title": "Should there be a digital detox day each week?",
+    "options": [
+      "Yes",
+      "No",
+      "Nice idea but unrealistic"
+    ]
+  },
+  {
+    "title": "Are video games a legitimate sport (esports)?",
+    "options": [
+      "Yes",
+      "No",
+      "Only some competitive games"
+    ]
+  },
+  {
+    "title": "Best video game console?",
+    "options": [
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "PC gaming"
+    ]
+  },
+  {
+    "title": "Should schools include esports teams?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Are book adaptations usually worse than the book?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends on the adaptation"
+    ]
+  },
+  {
+    "title": "Physical books or e-books?",
+    "options": [
+      "Physical books",
+      "E-books",
+      "Audiobooks"
+    ]
+  },
+  {
+    "title": "Best fictional writing genre?",
+    "options": [
+      "Fantasy",
+      "Sci-fi",
+      "Thriller",
+      "Romance"
+    ]
+  },
+  {
+    "title": "Should public libraries get more government funding?",
+    "options": [
+      "Yes",
+      "No",
+      "Funding is already sufficient"
+    ]
+  },
+  {
+    "title": "Is traveling alone better than traveling with others?",
+    "options": [
+      "Alone",
+      "With others",
+      "Depends on the trip"
+    ]
+  },
+  {
+    "title": "Beach vacation or mountain retreat?",
+    "options": [
+      "Beach",
+      "Mountains",
+      "City break instead"
+    ]
+  },
+  {
+    "title": "Should more countries adopt visa-free travel within Africa?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for certain countries"
+    ]
+  },
+  {
+    "title": "Is public transportation better than owning a car?",
+    "options": [
+      "Public transport",
+      "Owning a car",
+      "Depends on the city"
+    ]
+  },
+  {
+    "title": "Should cities ban cars from downtown areas?",
+    "options": [
+      "Yes",
+      "No",
+      "Only on certain days"
+    ]
+  },
+  {
+    "title": "Are self-driving cars safe enough for wide adoption?",
+    "options": [
+      "Yes",
+      "No",
+      "Not yet, but soon"
+    ]
+  },
+  {
+    "title": "Should there be more bike lanes in cities?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in dense urban areas"
+    ]
+  },
+  {
+    "title": "Is renting better than buying a home right now?",
+    "options": [
+      "Renting",
+      "Buying",
+      "Depends on the market"
+    ]
+  },
+  {
+    "title": "Should short-term rentals like Airbnb be more regulated?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in housing-scarce cities"
+    ]
+  },
+  {
+    "title": "Should landlords be capped on how much they can raise rent yearly?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Is a 9-to-5 job outdated?",
+    "options": [
+      "Yes",
+      "No",
+      "It depends on the industry"
+    ]
+  },
+  {
+    "title": "Should companies disclose employee salary ranges publicly?",
+    "options": [
+      "Yes",
+      "No",
+      "Only internally"
+    ]
+  },
+  {
+    "title": "Is job hopping every 1-2 years a smart career strategy?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends on the field"
+    ]
+  },
+  {
+    "title": "Are internships without pay ethical?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if they offer real training"
+    ]
+  },
+  {
+    "title": "Should companies require a return to full-time office?",
+    "options": [
+      "Yes",
+      "No",
+      "Hybrid is the right balance"
+    ]
+  },
+  {
+    "title": "Is starting a business riskier today than 10 years ago?",
+    "options": [
+      "Yes",
+      "No",
+      "About the same"
+    ]
+  },
+  {
+    "title": "Should startups prioritize profit over growth?",
+    "options": [
+      "Profit",
+      "Growth",
+      "Balance both from day one"
+    ]
+  },
+  {
+    "title": "Is a formal business plan necessary to start a company?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for raising investment"
+    ]
+  },
+  {
+    "title": "Should more people pursue trade skills over university degrees?",
+    "options": [
+      "Yes",
+      "No",
+      "Both paths are equally valid"
+    ]
+  },
+  {
+    "title": "Are internet influencers replacing traditional journalists?",
+    "options": [
+      "Yes",
+      "No",
+      "They serve different roles"
+    ]
+  },
+  {
+    "title": "Should news outlets be banned from using clickbait headlines?",
+    "options": [
+      "Yes",
+      "No",
+      "Self-regulation is enough"
+    ]
+  },
+  {
+    "title": "Is print journalism dead?",
+    "options": [
+      "Yes",
+      "No",
+      "It's shrinking but not dead"
+    ]
+  },
+  {
+    "title": "Should fact-checking be mandatory on social media posts?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for viral content"
+    ]
+  },
+  {
+    "title": "Is the metaverse the future of social interaction?",
+    "options": [
+      "Yes",
+      "No",
+      "A niche use case only"
+    ]
+  },
+  {
+    "title": "Will VR headsets become as common as smartphones?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for gaming"
+    ]
+  },
+  {
+    "title": "Should companies be allowed to use AI to replace customer support entirely?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for basic queries"
+    ]
+  },
+  {
+    "title": "Is it ethical to use AI-generated art commercially?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if disclosed"
+    ]
+  },
+  {
+    "title": "Should music streaming platforms pay artists more per stream?",
+    "options": [
+      "Yes",
+      "No",
+      "The current model needs an overhaul"
+    ]
+  },
+  {
+    "title": "Is vinyl making a real comeback or is it just nostalgia?",
+    "options": [
+      "Real comeback",
+      "Just nostalgia",
+      "A permanent niche market"
+    ]
+  },
+  {
+    "title": "Should concerts have a price cap to prevent scalping?",
+    "options": [
+      "Yes",
+      "No",
+      "Better anti-bot ticketing instead"
+    ]
+  },
+  {
+    "title": "Is gym membership worth it compared to home workouts?",
+    "options": [
+      "Gym",
+      "Home workouts",
+      "Depends on the person"
+    ]
+  },
+  {
+    "title": "Should junk food ads be banned during children's TV programming?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Is intermittent fasting an effective long-term health strategy?",
+    "options": [
+      "Yes",
+      "No",
+      "It works for some people, not all"
+    ]
+  },
+  {
+    "title": "Should mental health days be a standard workplace benefit?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in high-stress industries"
+    ]
+  },
+  {
+    "title": "Is a plant-based diet healthier than an omnivorous one?",
+    "options": [
+      "Yes",
+      "No",
+      "Depends on how it's done"
+    ]
+  },
+  {
+    "title": "Should sugar be taxed like tobacco?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "title": "Is 8 hours of sleep actually necessary for everyone?",
+    "options": [
+      "Yes",
+      "No, it varies by person",
+      "Not sure"
+    ]
+  },
+  {
+    "title": "Should employers be required to offer mental health coverage?",
+    "options": [
+      "Yes",
+      "No",
+      "Only large companies"
+    ]
+  },
+  {
+    "title": "Is social media use linked to declining mental health in teens?",
+    "options": [
+      "Yes, strongly",
+      "Somewhat",
+      "No real link"
+    ]
+  },
+  {
+    "title": "Should pets be allowed in more workplaces?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in pet-friendly industries"
+    ]
+  },
+  {
+    "title": "Dogs or cats?",
+    "options": [
+      "Dogs",
+      "Cats",
+      "Neither, other pets"
+    ]
+  },
+  {
+    "title": "Should zoos be phased out in favor of wildlife sanctuaries?",
+    "options": [
+      "Yes",
+      "No",
+      "Zoos can be improved instead"
+    ]
+  },
+  {
+    "title": "Should genetically modified crops be more widely embraced?",
+    "options": [
+      "Yes",
+      "No",
+      "Only with strict labeling"
+    ]
+  },
+  {
+    "title": "Is lab-grown meat the future of food production?",
+    "options": [
+      "Yes",
+      "No",
+      "A niche product only"
+    ]
+  },
+  {
+    "title": "Should recycling be mandatory for all households?",
+    "options": [
+      "Yes",
+      "No",
+      "Incentives work better than mandates"
+    ]
+  },
+  {
+    "title": "Is it too late to reverse the effects of climate change?",
+    "options": [
+      "Yes",
+      "No",
+      "We can still slow it significantly"
+    ]
+  }
+]

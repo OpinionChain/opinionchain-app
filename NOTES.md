@@ -50,4 +50,5 @@ Ran against `CBRIDOVC…FNZP`. No new keypair or duplicate instance created (con
 | Wallet SDK | `@stellar/freighter-api@6.0.1` | Methods on the **default export** (`requestAccess`/`getAddress`→`{address,error}`, `isConnected`→`{isConnected}`, `signTransaction(xdr,{networkPassphrase,address})`→`{signedTxXdr}`) |
 | Contract SDK | `@stellar/stellar-sdk@16.0.1` | `rpc.Server`, `Contract`, `TransactionBuilder`, `nativeToScVal`. Network passphrase `Test SDF Network ; September 2015` |
 | Icons | `lucide-react@1.23.0` | Keyword→icon badge mapping in `lib/topicIcon.tsx` |
-| Vote/create tx | Phase 2b (pending) | Detail page + wallet connect done in 2a; on-chain vote()/create_topic() signing not yet wired |
+| Vote tx | **Phase 2b DONE** | `lib/contract.ts` builds→prepares(simulate)→Freighter signs→submits→polls. Already-voted trap classified via `isAlreadyVotedError`. Verified headlessly vs live testnet: topic 1 (voted) traps + classifier=true; topic 0 (unvoted) simulates OK |
+| create_topic tx | **Phase 2c DONE** | `/create` page: wallet-gated form, dynamic 2–6 options, validation (empty/dupe/min-2). Same prepare→sign→submit→poll path. Encoding verified via live simulation (predicted next id = 2). Shows new topic id + link on success |

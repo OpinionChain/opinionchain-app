@@ -9,11 +9,12 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, Loader2 } from "lucide-react";
+import { ArrowLeft, Loader2, Check } from "lucide-react";
 import { Topic, fetchTopic, totalVotes } from "@/lib/api";
 import { topicIcon } from "@/lib/topicIcon";
 import { useWallet } from "@/lib/wallet";
 import { NETWORK } from "@/lib/network";
+import { submitVote, isAlreadyVotedError, describeTxError } from "@/lib/contract";
 
 type VoteStatus =
   | { kind: "idle" }
@@ -24,12 +25,18 @@ type VoteStatus =
 export function TopicDetail({ initialTopic }: { initialTopic: Topic }) {
   const [topic, setTopic] = useState<Topic>(initialTopic);
   const [status, setStatus] = useState<VoteStatus>({ kind: "idle" });
+  // The option this user voted for in this session (locks further voting).
+  const [myVote, setMyVote] = useState<number | null>(null);
 
-  const { address, network, connect } = useWallet();
+  const { address, network, connect, signTransaction } = useWallet();
   const { Icon, gradient } = topicIcon(topic.title);
   const total = totalVotes(topic);
   const wrongNetwork = Boolean(address && network && network !== NETWORK);
-  const canVote = Boolean(address) && !wrongNetwork && status.kind !== "pending";
+  const canVote =
+    Boolean(address) &&
+    !wrongNetwork &&
+    status.kind !== "pending" &&
+    myVote === null;
 
   /** Re-read this topic from the backend and update the bars. */
   async function refetch() {
@@ -38,20 +45,34 @@ export function TopicDetail({ initialTopic }: { initialTopic: Topic }) {
   }
 
   /**
-   * Cast a vote for `optionIndex`.
-   * Phase 2b replaces the body with the real Freighter-signed contract call;
-   * for now it explains that voting is wired in the next step.
+   * Cast a real on-chain vote for `optionIndex`:
+   * build → simulate/prepare → Freighter sign → submit → poll → refetch.
    */
   async function castVote(optionIndex: number) {
-    if (!canVote) return;
+    if (!canVote || !address) return;
     setStatus({ kind: "pending", option: optionIndex });
-    // --- Phase 2b will implement the on-chain transaction here ---
-    setStatus({
-      kind: "error",
-      message: "Voting transaction is wired up in the next step.",
-    });
-    // After a real successful vote we'll call: await refetch();
-    void refetch;
+    try {
+      await submitVote({
+        topicId: topic.id,
+        optionIndex,
+        publicKey: address,
+        signXdr: signTransaction,
+      });
+      // Confirmed on-chain — pull fresh tallies and lock this session's vote.
+      await refetch();
+      setMyVote(optionIndex);
+      setStatus({ kind: "success" });
+    } catch (err) {
+      if (isAlreadyVotedError(err)) {
+        setMyVote(optionIndex); // they already voted; lock the UI too
+        setStatus({
+          kind: "error",
+          message: "You’ve already voted on this topic.",
+        });
+      } else {
+        setStatus({ kind: "error", message: describeTxError(err) });
+      }
+    }
   }
 
   return (
@@ -94,13 +115,18 @@ export function TopicDetail({ initialTopic }: { initialTopic: Topic }) {
           const count = topic.vote_counts[i];
           const pct = total > 0 ? Math.round((count / total) * 100) : 0;
           const isPending = status.kind === "pending" && status.option === i;
+          const isMyVote = myVote === i;
           return (
             <button
               key={i}
               type="button"
               onClick={() => castVote(i)}
               disabled={!canVote}
-              className="group relative w-full overflow-hidden rounded-2xl border border-black/[0.06] bg-surface/60 p-4 text-left backdrop-blur-md transition-all enabled:hover:border-brand-500/50 enabled:hover:shadow-lg enabled:hover:shadow-brand-500/10 disabled:cursor-default dark:border-white/[0.08]"
+              className={`group relative w-full overflow-hidden rounded-2xl border p-4 text-left backdrop-blur-md transition-all enabled:hover:border-brand-500/50 enabled:hover:shadow-lg enabled:hover:shadow-brand-500/10 disabled:cursor-default dark:border-white/[0.08] ${
+                isMyVote
+                  ? "border-brand-500/50 bg-brand-500/5"
+                  : "border-black/[0.06] bg-surface/60"
+              }`}
             >
               {/* Result fill bar (behind content) */}
               <div
@@ -111,6 +137,9 @@ export function TopicDetail({ initialTopic }: { initialTopic: Topic }) {
               <div className="relative z-10 flex items-center justify-between gap-3">
                 <span className="flex items-center gap-2 font-medium">
                   {isPending && <Loader2 size={15} className="animate-spin" />}
+                  {isMyVote && !isPending && (
+                    <Check size={15} className="text-brand-500" />
+                  )}
                   {option}
                 </span>
                 <span className="shrink-0 text-sm tabular-nums text-muted">

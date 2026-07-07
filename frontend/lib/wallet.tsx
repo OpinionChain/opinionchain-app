@@ -16,7 +16,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { NETWORK } from "./network";
+import { NETWORK, NETWORK_PASSPHRASE } from "./network";
 
 interface WalletState {
   address: string | null;
@@ -28,6 +28,8 @@ interface WalletState {
   network: string | null;
   connect: () => Promise<void>;
   disconnect: () => void;
+  /** Sign a base64 tx XDR with Freighter; resolves to the signed XDR. */
+  signTransaction: (xdr: string) => Promise<string>;
 }
 
 const WalletContext = createContext<WalletState | null>(null);
@@ -147,6 +149,26 @@ export function WalletProvider({ children }: { children: ReactNode }) {
     // Note: Freighter has no programmatic "revoke"; this clears our app state.
   }, []);
 
+  // Sign a transaction XDR with Freighter using the connected account. Throws a
+  // clean Error on decline/failure so callers can classify it.
+  const signTransaction = useCallback(
+    async (xdr: string): Promise<string> => {
+      if (!address) throw new Error("Wallet not connected.");
+      const res = await freighter.signTransaction(xdr, {
+        networkPassphrase: NETWORK_PASSPHRASE,
+        address,
+      });
+      if (res?.error) {
+        const msg =
+          typeof res.error === "string" ? res.error : "Freighter signing failed.";
+        throw new Error(msg);
+      }
+      if (!res?.signedTxXdr) throw new Error("No signed transaction returned.");
+      return res.signedTxXdr;
+    },
+    [address]
+  );
+
   return (
     <WalletContext.Provider
       value={{
@@ -157,6 +179,7 @@ export function WalletProvider({ children }: { children: ReactNode }) {
         network,
         connect,
         disconnect,
+        signTransaction,
       }}
     >
       {children}
